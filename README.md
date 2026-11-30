@@ -13,8 +13,9 @@
   <a href="https://allenai.org/blog/robotrack">
     <img alt="Blog Post" src="https://img.shields.io/badge/Blog-Post-F0529C">
   </a>
-  <!-- TODO: arXiv badge  <a href="https://arxiv.org/abs/ARXIV_ID"><img alt="Paper URL" src="https://img.shields.io/badge/arXiv-ARXIV_ID-red?logo=arxiv"></a> -->
-  <a href="https://huggingface.co/allenai/RoboTracker">
+  <a href="https://arxiv.org/abs/2611.35306">
+    <img alt="Paper URL" src="https://img.shields.io/badge/arXiv-2611.35306-red?logo=arxiv">
+  </a>  <a href="https://huggingface.co/allenai/RoboTracker">
     <img alt="RoboTracker" src="https://img.shields.io/badge/HF-RoboTracker-yellow?logo=huggingface">
   </a>
   <a href="https://huggingface.co/allenai/RoboTracker-Warp">
@@ -446,15 +447,13 @@ robot with supervision and an emergency stop.
 ## 9. Citation
 
 ```bibtex
-@misc{robotrack,
-  title        = {RoboTrack: Point Tracking for Real-World Robotic Manipulation},
-  author       = {Shao, Vincent and Argus, Max and Han, Winson and VanderBilt, Eli and Schoenick, Carissa and Farhadi, Ali and Krishna, Ranjay and Ren, Zhongzheng and Park, Jae Sung},
-  year         = {2026},
-  howpublished = {\url{https://allenai.org/papers/robotrack}}
+@article{robotrack,
+  title   = {RoboTrack: Point Tracking for Real-World Robotic Manipulation},
+  author  = {Shao, Vincent and Argus, Max and Han, Winson and VanderBilt, Eli and Schoenick, Carissa and Farhadi, Ali and Krishna, Ranjay and Ren, Zhongzheng and Park, Jae Sung},
+  journal = {arXiv preprint arXiv:2611.35306},
+  year    = {2026}
 }
 ```
-<!-- TODO: switch to the arXiv entry (journal = {arXiv preprint arXiv:XXXX.XXXXX}) once the paper is posted -->
-
 ## 10. Acknowledgements
 
 This repository builds on open-source work, and we thank the authors for releasing it:
